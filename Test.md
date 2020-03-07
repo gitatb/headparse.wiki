@@ -1,4 +1,4 @@
-Current Game Developer Problem
+**Current Game Developer Problem**
 
 A current subset of GitHub’s customers that work with large binaries, particularly game developers find it challenging to use GitHub as their primary VCS tool. GitHub is dedicated to being a “home for all developers,” so ensuring that we have deliver on that promise. Addressing points of our product will allow us to serve game developers in our larger developer community.
 
